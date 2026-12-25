@@ -195,18 +195,12 @@ const About = () => {
   }, []);
 
   const skills = [
-    'Python',
     'SQL',
-    'DAX',
-    'Pandas & NumPy',
-    'scikit-learn & TensorFlow',
-    'Matplotlib & Seaborn',
-    'Power BI',
-    'Metabase',
-    'Tableau',
-    'Django',
-    'AWS Textract (OCR)',
-    'Git & GitHub',
+    'Google BigQuery',
+    'Building Data Hub (BDH)',
+    'Building BI Dashboards',
+    'Data Modeling & ETL',
+    'KPI Analysis & Data Validation',
   ];
 
   return (
