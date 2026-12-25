@@ -186,17 +186,15 @@ const Panel = styled.div`
     line-height: 1.7;
     color: var(--slate);
 
-    /* Justify experience bullets consistently, including Markdown paragraphs. */
+    /* Apply justification to the actual Markdown-rendered experience bullets. */
     text-align: justify;
     text-justify: inter-word;
-    text-align-last: left;
     hyphens: auto;
     overflow-wrap: break-word;
 
     p {
       text-align: justify;
       text-justify: inter-word;
-      text-align-last: left;
       hyphens: auto;
       overflow-wrap: break-word;
     }
@@ -362,7 +360,7 @@ const Jobs = () => {
               </h3>
 
               <span className="range">{activeFm.range}</span>
-              <div dangerouslySetInnerHTML={{ __html: activeHtml }} />
+              <div className="job-description" dangerouslySetInnerHTML={{ __html: activeHtml }} />
             </Panel>
           </CSSTransition>
         </SwitchTransition>
@@ -384,7 +382,7 @@ const Jobs = () => {
                 </span>
               </h3>
               <span className="range">{fm.range}</span>
-              <div dangerouslySetInnerHTML={{ __html: node.html }} />
+              <div className="job-description" dangerouslySetInnerHTML={{ __html: node.html }} />
             </Panel>
           );
         })}
