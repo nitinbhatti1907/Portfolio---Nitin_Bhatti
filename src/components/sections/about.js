@@ -230,53 +230,17 @@ const About = () => {
           </StyledPic>
 
           <p>
-            I'm Nitin Bhatti, a <b>Data Analyst / Business Intelligence Analyst</b> with 3+ years of experience
-            transforming complex business data into <b>dashboards, reporting solutions, and actionable insights</b>.
-            My core toolkit includes <b>SQL, Power BI, Tableau, Python, and cloud data platforms</b>, supported by{' '}
-            <b>DAX, Power Query, Azure Data Factory, Microsoft Fabric, Snowflake, Excel, and Power Automate</b>.
-            I work across the analytics lifecycle, including{' '}
-            <b>data modeling, ETL, KPI development, data quality, statistical analysis, reporting automation, and business requirements</b>,
-            with a focus on building scalable analytics solutions that support better decision-making.
+            I'm Nitin Bhatti, a <b>Data Analyst and Business Intelligence professional</b> with 3+ years of
+            experience turning complex data into <b>clear dashboards, automated reports, and actionable insights</b>.
+            I use <b>SQL, Python, Power BI, and Tableau</b> to build practical analytics solutions that help teams
+            make informed decisions.
           </p>
 
           <p>
-            Currently, I work as a <b>Data Analyst at Dell Technologies</b>, where I partner with{' '}
-            <b>finance, operations, supply chain, and engineering teams</b> to translate business requirements into scalable BI solutions.
-            I build <b>Power BI and Tableau dashboards, semantic models, DAX measures, and KPI frameworks</b>,
-            develop advanced <b>SQL queries and Azure Data Factory pipelines</b> across CRM, ERP, and enterprise data sources,
-            and perform <b>data validation, reconciliation, trend analysis, and root-cause analysis</b> to improve reporting quality.
-            I also automate recurring reporting using <b>Python, SQL, Excel, and Power Automate</b> and analyze
-            budgets, costs, variances, and forecasts to identify risks and optimization opportunities.
-          </p>
-
-          <p>
-            Previously, as a <b>Business Intelligence Analyst at HCLTech</b>, I built{' '}
-            <b>Power BI and Tableau dashboards</b> for KPI tracking, business performance, and operational reporting.
-            I developed and optimized <b>SQL queries, views, and datasets</b> across
-            <b> PostgreSQL, MySQL, and Snowflake</b>, and automated ETL and reporting using{' '}
-            <b>Python, Pandas, SQL, AWS S3, and AWS Glue</b>.
-            I also performed <b>EDA, regression, forecasting, and root-cause analysis</b>,
-            partnered with stakeholders on <b>KPI definitions, UAT, data validation, DAX standards, and self-service BI reporting</b>,
-            and analyzed <b>10M+ records</b> using advanced SQL to identify trends, anomalies, and actionable insights.
-          </p>
-
-          <p>
-            Earlier at <b>TechAnek Technologies</b>, I developed standardized{' '}
-            <b>SSRS reports and SQL Server datasets</b>, built SQL models using{' '}
-            <b>CTEs, joins, window functions, and reusable views</b>, and automated ETL and validation workflows using{' '}
-            <b>SSIS and Excel</b>. I also built <b>Metabase dashboards and ad hoc reports</b>,
-            optimized SQL, and gathered business requirements to translate them into
-            reusable datasets, dashboards, and reports.
-          </p>
-
-          <p>
-            My goal is to deliver analytics <b>end-to-end</b> — from understanding business requirements and validating data
-            to developing reliable models, dashboards, KPIs, and reporting solutions that help stakeholders make better decisions.
-            I'm continuing to deepen my expertise in{' '}
-            <b>Power BI, SQL, Python, Tableau, cloud analytics, data modeling, and business intelligence</b>.
-            I completed my <b>M.Sc. in Computer Science at Algoma University</b> and I'm open to{' '}
-            <b>Data Analyst, Business Intelligence Analyst, BI Analyst, Reporting Analyst, Power BI Analyst, and related Analytics roles</b>{' '}
-            in Canada.
+            I currently work as a <b>Data Analyst (Mission Control) at KODE Labs</b>, supporting analytics for
+            smart-building operations. Previously, I worked at <b>Dell Technologies, HCLTech, and TechAnek
+            Technologies</b>. I hold an <b>M.Sc. in Computer Science from Algoma University</b> and enjoy
+            solving business problems with reliable, meaningful data.
           </p>
 
           <p className="skills-intro">Here are a few technologies I’ve been working with recently:</p>
