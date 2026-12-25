@@ -14,8 +14,8 @@ range: 'Dec 2026 — Present'
 url: 'https://kodelabs.com/'
 ---
 
-- Support **Mission Control analytics** for smart-building operations, turning building and portfolio data into useful insights.
-
-- Work with **Building Data Hub (BDH)** and **Building BI** to support data validation, reporting, and dashboard development.
-
-- Collaborate with cross-functional teams to investigate data issues, align on metrics, and improve the reliability of analytics outputs.
+- Support **Building Data Hub (BDH) pipelines and data transformations** using **SQL and Google BigQuery** to prepare smart-building data for analysis.
+- Develop and refine **Building BI dashboards**, translating operational requirements into clear **KPIs, visualizations, and reporting views**.
+- Validate **data quality, KPI calculations, and dashboard outputs** through QA checks and reviews to improve reporting reliability.
+- Collaborate with **engineering and project leads** on sprint tasks, clarifying priorities, dependencies, and expected analytics deliverables.
+- Document analytics logic and work with **Tech Leads, Support, and Client Success** to address reporting needs and support dashboard handoffs.
