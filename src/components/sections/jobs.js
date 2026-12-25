@@ -186,9 +186,20 @@ const Panel = styled.div`
     line-height: 1.7;
     color: var(--slate);
 
-    /* clean multi-line bullets */
+    /* Justify experience bullets consistently, including Markdown paragraphs. */
     text-align: justify;
     text-justify: inter-word;
+    text-align-last: left;
+    hyphens: auto;
+    overflow-wrap: break-word;
+
+    p {
+      text-align: justify;
+      text-justify: inter-word;
+      text-align-last: left;
+      hyphens: auto;
+      overflow-wrap: break-word;
+    }
 
     &::before {
       content: '▹';
