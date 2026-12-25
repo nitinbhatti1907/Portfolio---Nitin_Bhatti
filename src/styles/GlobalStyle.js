@@ -466,13 +466,14 @@ const GlobalStyle = createGlobalStyle`
 
   .gatsby-image-outer-wrapper { height: 100%; }
 
-  #experience .tab-panels ul.job-description li,
-  #experience .tab-panels ul.job-description p {
+  /* The Experience cards render Markdown paragraphs inside .job-description. */
+  #experience .job-description li,
+  #experience .job-description li p {
     text-align: justify !important;
     text-justify: inter-word;
     hyphens: auto;
+    overflow-wrap: break-word;
     white-space: normal;
-    line-height: 1.6;
   }
 
   ${TransitionStyles};
