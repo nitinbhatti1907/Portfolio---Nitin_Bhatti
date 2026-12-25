@@ -231,40 +231,102 @@ const TableWrap = styled.div`
           a + a {
             margin-left: 10px;
           }
+
+          .preview-count {
+            margin-left: 4px;
+            font-family: var(--font-mono);
+            font-size: var(--fz-xxs);
+            color: var(--green);
+          }
         }
       }
     }
   }
 `;
 
-/* Rows: add more dashboards later; filters auto-update from `tool` */
+/* Dashboard gallery: Power BI screenshots are hosted publicly on GitHub. */
 const rows = [
   {
     series: '01',
     tool: 'Power BI',
-    title: 'Sales Insights',
-    tags: 'Region · Product · Drilldowns',
-    href: 'https://drive.google.com/file/d/1rWlweySLS6Ok16gCAnDepFsfCjdtXTbT/view',
-    github: 'https://github.com/nitinbhatti1907/PowerBI-Dashboards',
+    title: 'AWS Serverless Sales Analytics',
+    tags: 'S3 · Lambda · Glue · Athena · Power BI',
+    github: 'https://github.com/nitinbhatti1907/Data-Analytics-Power-BI-Portfolio/tree/master/AWS-Serverless-ETL-Sales-Analytics',
+    views: [
+      { label: 'Dashboard screenshot', href: 'https://raw.githubusercontent.com/nitinbhatti1907/Data-Analytics-Power-BI-Portfolio/master/AWS-Serverless-ETL-Sales-Analytics/Images/Dashboard.png' },
+    ],
   },
   {
     series: '02',
     tool: 'Power BI',
-    title: 'Personal Finance',
-    tags: 'DAX · Data Modeling · Budget vs. Actual',
-    href: 'https://drive.google.com/file/u/0/d/1QstYuUGWija_QH8OHV7RFsZylvZeseRJ/view?usp=sharing&pli=1',
-    github: 'https://github.com/nitinbhatti1907/PowerBI-Dashboards',
+    title: 'Financial Data Warehouse Analytics',
+    tags: 'SQL Server · SSIS · ETL · DAX',
+    github: 'https://github.com/nitinbhatti1907/Data-Analytics-Power-BI-Portfolio/tree/master/Financial-Data-Warehouse-SSIS-PowerBI',
+    views: [
+      { label: 'Dashboard screenshot', href: 'https://raw.githubusercontent.com/nitinbhatti1907/Data-Analytics-Power-BI-Portfolio/master/Financial-Data-Warehouse-SSIS-PowerBI/Images/Dashboard.png' },
+    ],
   },
   {
     series: '03',
+    tool: 'Power BI',
+    title: 'Retail Analytics - Azure Synapse',
+    tags: 'PySpark · Medallion · Power BI',
+    github: 'https://github.com/nitinbhatti1907/Data-Analytics-Power-BI-Portfolio/tree/master/Azure-Synapse-Analytics',
+    views: [
+      { label: 'Dashboard screenshot', href: 'https://raw.githubusercontent.com/nitinbhatti1907/Data-Analytics-Power-BI-Portfolio/master/Azure-Synapse-Analytics/Images/Home.png' },
+    ],
+  },
+  {
+    series: '04',
+    tool: 'Power BI',
+    title: 'Retail Insights - Azure ADF',
+    tags: 'ADF · ADLS Gen2 · DAX · KPIs',
+    github: 'https://github.com/nitinbhatti1907/Data-Analytics-Power-BI-Portfolio/tree/master/Retail-Insights-Azure-ADF',
+    views: [
+      { label: 'Dashboard screenshot', href: 'https://raw.githubusercontent.com/nitinbhatti1907/Data-Analytics-Power-BI-Portfolio/master/Retail-Insights-Azure-ADF/Images/Home.png' },
+    ],
+  },
+  {
+    series: '05',
+    tool: 'Power BI',
+    title: 'Pizza Sales Analysis',
+    tags: 'SQL · DAX · KPI Validation',
+    github: 'https://github.com/nitinbhatti1907/Data-Analytics-Power-BI-Portfolio/tree/master/Pizza-Sales-Analysis',
+    views: [
+      { label: 'Home dashboard screenshot', href: 'https://raw.githubusercontent.com/nitinbhatti1907/Data-Analytics-Power-BI-Portfolio/master/Pizza-Sales-Analysis/Images/Home.png' },
+      { label: 'Best vs Worst Sellers dashboard screenshot', href: 'https://raw.githubusercontent.com/nitinbhatti1907/Data-Analytics-Power-BI-Portfolio/master/Pizza-Sales-Analysis/Images/Best%20VS%20Worst.png' },
+    ],
+  },
+  {
+    series: '06',
+    tool: 'Power BI',
+    title: 'Sales Insights',
+    tags: 'Region · Product · Drilldowns',
+    github: 'https://github.com/nitinbhatti1907/Data-Analytics-Power-BI-Portfolio/tree/master/Sales-Insight-Dashboard',
+    views: [
+      { label: 'Dashboard screenshot', href: 'https://github.com/user-attachments/assets/8c09877c-5c68-4a2c-ad4e-cdacf903fdf6' },
+    ],
+  },
+  {
+    series: '07',
+    tool: 'Power BI',
+    title: 'Personal Finance',
+    tags: 'DAX · Data Modeling · Cash Flow',
+    github: 'https://github.com/nitinbhatti1907/Data-Analytics-Power-BI-Portfolio/tree/master/Finance-Dashboard',
+    views: [
+      { label: 'Dashboard screenshot', href: 'https://github.com/user-attachments/assets/5c0dc60c-8980-4148-9885-fa85d5747b18' },
+    ],
+  },
+  {
+    series: '08',
     tool: 'Tableau',
     title: 'Climate Dashboard - Canada',
     tags: 'Model Prediction · KPI · Data Preprocessing',
-    href: 'https://public.tableau.com/app/profile/nitin.pravinbhai.bhatti/viz/DataNorth/ClimateDashboard',
     github: 'https://github.com/nitinbhatti1907/Tableau-Dashboards',
+    views: [
+      { label: 'Interactive Tableau dashboard', href: 'https://public.tableau.com/app/profile/nitin.pravinbhai.bhatti/viz/DataNorth/ClimateDashboard' },
+    ],
   },
-  // later you can add Metabase rows like:
-  // { series: '04', tool: 'Metabase', title: '...', tags: '...', href: '...', github: '...' },
 ];
 
 export default function AllDashboards({ location }) {
@@ -327,7 +389,14 @@ export default function AllDashboards({ location }) {
                 <tr key={`${r.series}-${i}`}>
                   <td className="overline series">{r.series}</td>
                   <td className="tool hide-on-mobile">{r.tool}</td>
-                  <td className="title">{r.title}</td>
+                  <td className="title">
+                    {r.title}
+                    {r.views.length > 1 && (
+                      <small style={{ display: 'block', marginTop: 4, color: 'var(--slate)', fontSize: 'var(--fz-xs)', fontWeight: 400 }}>
+                        {r.views.length} dashboard pages
+                      </small>
+                    )}
+                  </td>
                   <td className="tags hide-on-mobile">{r.tags}</td>
                   <td className="links">
                     <div className="links-inner">
@@ -335,26 +404,28 @@ export default function AllDashboards({ location }) {
                         <a
                           className="icon-link"
                           href={r.github}
-                          aria-label="GitHub link"
+                          aria-label={`View ${r.title} project on GitHub`}
                           target="_blank"
                           rel="noreferrer"
-                          title="GitHub"
+                          title="GitHub project"
                         >
                           <Icon name="GitHub" />
                         </a>
                       )}
-                      {r.href && (
+                      {r.views.map((view, index) => (
                         <a
+                          key={`${r.series}-preview-${index}`}
                           className="icon-link"
-                          href={r.href}
-                          aria-label="External link"
+                          href={view.href}
+                          aria-label={`View ${r.title}: ${view.label}`}
                           target="_blank"
                           rel="noreferrer"
-                          title="Open"
+                          title={view.label}
                         >
                           <Icon name="External" />
+                          {r.views.length > 1 && <span className="preview-count">{index + 1}</span>}
                         </a>
-                      )}
+                      ))}
                     </div>
                   </td>
                 </tr>
