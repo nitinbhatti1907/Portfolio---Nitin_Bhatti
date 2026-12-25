@@ -174,6 +174,11 @@ const Preview = styled.div`
     radial-gradient(600px 400px at 15% 20%, rgba(34,211,238,.10), transparent 55%),
     rgba(10,20,35,.55);
 
+  a {
+    display: block;
+    width: 100%;
+  }
+
   canvas, img, video {
     width: 100%;
     aspect-ratio: 16 / 9;
@@ -189,20 +194,20 @@ const Preview = styled.div`
 
 const DASHBOARDS = [
   {
-    eyebrow: 'OVERVIEW',
-    title: 'Climate Dashboard - Canada (Tableau)',
-    blurb: 'Hottest Day, Coldest Day, Total Precipitation, and etc.',
-    tags: ['Model Prediction', 'Data Preprocessing', 'KPI'],
-    href: 'https://public.tableau.com/app/profile/nitin.pravinbhai.bhatti/viz/DataNorth/ClimateDashboard',
-    image: '/dashboards/canada-climate.png',
+    eyebrow: 'DATA WAREHOUSING',
+    title: 'Financial Data Warehouse (Power BI)',
+    blurb: 'End-to-end financial analytics built on SQL Server, SSIS, and a reporting-ready data warehouse.',
+    tags: ['SQL Server', 'SSIS', 'Power BI', 'DAX'],
+    href: 'https://github.com/nitinbhatti1907/Data-Analytics-Power-BI-Portfolio/tree/master/Financial-Data-Warehouse-SSIS-PowerBI',
+    image: 'https://raw.githubusercontent.com/nitinbhatti1907/Data-Analytics-Power-BI-Portfolio/master/Financial-Data-Warehouse-SSIS-PowerBI/Images/Dashboard.png',
   },
   {
-    eyebrow: 'OVERVIEW',
-    title: 'Personal Finance (Power BI)',
-    blurb: 'Cashflow, savings rate, category trends, and target tracking.',
-    tags: ['DAX', 'Data Modeling', 'KPI'],
-    href: 'https://github.com/nitinbhatti1907/PowerBI-Dashboards',
-    image: '/dashboards/personal-finance.png',
+    eyebrow: 'CLOUD ANALYTICS',
+    title: 'Retail Analytics - Azure Synapse (Power BI)',
+    blurb: 'Retail dashboards powered by a Bronze-to-Gold PySpark data pipeline in Azure Synapse.',
+    tags: ['Azure Synapse', 'PySpark', 'Power BI', 'DAX'],
+    href: 'https://github.com/nitinbhatti1907/Data-Analytics-Power-BI-Portfolio/tree/master/Azure-Synapse-Analytics',
+    image: 'https://raw.githubusercontent.com/nitinbhatti1907/Data-Analytics-Power-BI-Portfolio/master/Azure-Synapse-Analytics/Images/Home.png',
   },
 ];
 
@@ -328,7 +333,9 @@ export default function Dashboards() {
 
             <Preview>
               {d.image ? (
-                <img src={d.image} alt={d.title} loading="lazy" />
+                <a href={d.image} target="_blank" rel="noreferrer" aria-label={`View ${d.title} dashboard screenshot`}>
+                  <img src={d.image} alt={d.title} loading="lazy" />
+                </a>
               ) : (
                 <div
                   style={{
