@@ -9,7 +9,7 @@ company: 'Dell Technologies'
 
 location: 'Canada'
 
-range: 'Sept 2025 — Present'
+range: 'Sept 2025 — Nov 2026'
 
 url: 'https://www.dell.com/en-ca'
 ---
